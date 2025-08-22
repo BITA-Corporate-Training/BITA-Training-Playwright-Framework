@@ -27,7 +27,7 @@ test.beforeEach('Setup Screen', async({browser})=>{
 test('TC01-Verify Url', async()=>{
     let currentScreenUrl =  page.url();
     expect(currentScreenUrl).toBe(`${process.env.url}inventory.html`);
-    console.log('Url Verified');
+    console.log('Website Url Verified');
     
     
 })
